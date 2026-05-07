@@ -1,0 +1,35 @@
+export {
+    Button as GupoButton,
+    Tab as GupoTab,
+    Tabs as GupoTabs,
+    NoticeBar as GupoNoticeBar,
+    Dialog as GupoDialog,
+    Radio as GupoRadio,
+    RadioGroup as GupoRadioGroup,
+    Field as GupoField,
+    Picker as GupoPicker,
+    Popup as GupoPopup,
+    Tabbar as GupoTabbar,
+    TabbarItem as GupoTabbarItem,
+    Uploader as GupoUploader,
+    popupProps as gupoPopupProps,
+    CellGroup as GupoCellGroup,
+    Badge as GupoBadge,
+    Stepper as GupoStepper,
+    PullRefresh as GupoPullRefresh,
+    List as GupoList,
+    Empty as GupoEmpty,
+    DatePicker as GupoDatePicker,
+    TimePicker as GupoTimePicker,
+    Search as GupoSearch,
+    Steps as GupoSteps,
+    Step as GupoStep,
+    Checkbox as GupoCheckbox,
+    CheckboxGroup as GupoCheckboxGroup,
+    Image as GupoImage,
+    Slider as GupoSlider,
+} from 'vant';
+
+import type { FieldType } from 'vant';
+
+export type GupoFieldType = FieldType;

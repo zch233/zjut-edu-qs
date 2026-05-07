@@ -1,0 +1,50 @@
+.questionnaireResult {
+    min-height: 100vh;
+    padding: 0 14px;
+    font-size: @fontSizeContent;
+    background-image: linear-gradient(180deg, rgb(25 137 250 / 14%) 0%, rgb(187 240 230 / 5%) 100%);
+
+    &-title {
+        padding: @space5 @space2;
+        font-size: @fontSizeTitle;
+        font-weight: bold;
+    }
+
+    &-card {
+        padding: @space1 @space5;
+        margin-bottom: @space3;
+        background-color: #fff;
+        border-radius: 10px;
+
+        &-item {
+            display: flex;
+            padding: @space3 0;
+            font-size: @fontSizeContent;
+
+            &:not(:last-child) {
+                border-bottom: 1px solid @colorBorder;
+            }
+
+            > label {
+                width: 4.3em;
+            }
+
+            > p {
+                flex: 1;
+                margin-left: 44px;
+                line-height: 1.4;
+            }
+        }
+    }
+
+    &-footer {
+        display: flex;
+        padding: 10px @space3;
+
+        button {
+            height: 40px;
+            margin: 0 @space2;
+            font-size: @fontSizeSubTitle;
+        }
+    }
+}

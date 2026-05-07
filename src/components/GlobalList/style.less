@@ -1,0 +1,26 @@
+.globalList.van-pull-refresh {
+    display: flex;
+    height: 100%;
+    flex: 1;
+    flex-direction: column;
+
+    .van-pull-refresh__track {
+        flex: 1;
+    }
+}
+
+.globalList {
+    &.refreshing {
+        .van-list__loading,
+        .van-list__finished-text {
+            display: none;
+        }
+    }
+}
+
+.globalList-empty {
+    padding: @space5 0;
+    font-size: @fontSizeContent;
+    color: @colorText3;
+    text-align: center;
+}

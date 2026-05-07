@@ -1,0 +1,129 @@
+.gpm-list-select {
+    --gpm-list-select-color: var(--color-master);
+    --gpm-list-select-color-tip: var(--color-danger);
+
+    &__header {
+        padding: calc(var(--space-4) + 2px) var(--space-4) var(--space-4);
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    &__title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: calc(var(--font-size-subtitle) - 1px);
+        font-weight: 600;
+
+        svg {
+            font-size: 0.8em;
+            color: var(--color-text-3);
+        }
+    }
+
+    &__search {
+        .van-search {
+            padding: calc(var(--space-4) + 2px) 0 0;
+
+            .van-cell {
+                line-height: 6.9vw;
+            }
+        }
+    }
+
+    &__content {
+        &__items {
+            max-height: 50vh;
+            overflow-y: auto;
+        }
+
+        &__item {
+            position: relative;
+            transition: all 0.25s;
+
+            //&::after {
+            //    position: absolute;
+            //    bottom: 0;
+            //    left: 50%;
+            //    width: calc(100% - var(--space-4) * 2);
+            //    height: 1px;
+            //    content: '';
+            //    background-color: var(--color-border);
+            //    transform: translateX(-50%);
+            //}
+
+            &:active {
+                background-color: #f2f3f5;
+            }
+
+            .itemText {
+                > span {
+                    font-size: var(--font-size-content);
+                    color: var(--color-text-3);
+                }
+            }
+
+            &--active {
+                .itemText {
+                    color: var(--gpm-list-select-color);
+
+                    > span {
+                        color: var(--gpm-list-select-color);
+                    }
+                }
+
+                .van-radio {
+                    .van-radio__icon--round .van-icon {
+                        color: var(--gpm-list-select-color);
+                        background-color: #fff;
+                    }
+                }
+            }
+
+            .itemTip {
+                font-size: var(--font-size-tips);
+                color: var(--gpm-list-select-color-tip);
+            }
+
+            .van-radio,
+            .van-checkbox {
+                box-sizing: border-box;
+                width: 100%;
+                padding: var(--space-3) var(--space-4) calc(var(--space-3) + 1px);
+                cursor: pointer;
+
+                .van-radio__label,
+                .van-checkbox__label {
+                    flex: 1;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    white-space: nowrap;
+                }
+
+                .van-icon {
+                    border-color: #fff;
+                }
+
+                .van-checkbox__icon .van-icon {
+                    border-color: var(--color-text-4);
+                }
+
+                .van-radio__icon--checked .van-icon {
+                    color: var(--gpm-list-select-color);
+                    background-color: #fff;
+                }
+
+                .van-checkbox__icon--checked .van-icon {
+                    border-color: var(--gpm-list-select-color);
+                }
+            }
+        }
+
+        &__button {
+            padding-top: var(--space-4);
+
+            button {
+                border-radius: 0;
+            }
+        }
+    }
+}

@@ -1,0 +1,20 @@
+export const AD = {
+    YCJY: 'yanchijiyi',
+    SZFH: 'mathsymbol-txt',
+    MoCA: 'mtlerzpg-moca',
+    MMSE: 'jmjsztjc-mmse',
+    JKJY: 'jikejiyi',
+    HAMD: 'hmedyy-hamd',
+    GDS: 'lnyy-gds',
+    AIS: 'asssm-ais',
+    label: {
+        yanchijiyi: '延迟记忆',
+        'mathsymbol-txt': '数字符号测试',
+        'mtlerzpg-moca': '蒙特利尔认知评估',
+        'jmjsztjc-mmse': '简明精神状态检查',
+        jikejiyi: '即可记忆',
+        'hmedyy-hamd': '汉密尔顿抑郁量表',
+        'lnyy-gds': '老年抑郁量表',
+        'asssm-ais': '阿森斯失眠量表',
+    },
+};

@@ -1,0 +1,49 @@
+.gupoTimeLineItem {
+    display: flex;
+
+    &-prefix {
+        width: 5.4em;
+        padding: 0 @space3;
+        font-size: @fontSize-tips;
+        line-height: 1.5;
+        color: @textColor-second;
+        text-align: right;
+    }
+
+    &-main {
+        position: relative;
+        padding-left: @space4;
+        font-size: @fontSize-content;
+        flex: 1;
+
+        &::before {
+            position: absolute;
+            top: 0.5em;
+            left: 0.375em;
+            width: 1px;
+            height: calc(100% - 0.5em);
+            background-color: #eee;
+            content: '';
+        }
+
+        &-header {
+            position: relative;
+            color: #999;
+
+            &::before {
+                position: absolute;
+                top: 50%;
+                left: calc(0px - @space4);
+                z-index: 1;
+                width: 0.27em;
+                height: 0.27em;
+                background-color: #fff;
+                border: 0.24em solid @masterColor;
+                border-radius: 50%;
+                content: '';
+                transform: translateY(-50%);
+                box-sizing: content-box;
+            }
+        }
+    }
+}

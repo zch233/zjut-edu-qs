@@ -1,0 +1,13 @@
+# +parser:tag=5498
+# +parser:tag=5503vpc
+# +parser:tag=5567
+# +parser:tag=5581
+# +parser:param:namespace=cloudladder-apps-bmo,release_name=bmo-questionnaire-mobile
+serviceAccountName: cloudladder-apps
+commonAnnotations:
+  kubesphere.io/description: "问卷中心-移动端"
+image:
+  fullname: ${image}
+apisix:
+  enabled: true
+  serviceNameOverride: "bmo-questionnaire-mobile"

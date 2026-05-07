@@ -1,0 +1,95 @@
+:root {
+    --color-master: #1989fa;
+    --color-master-light1: #5da6efff;
+    --color-master-light2: #ebf4ff;
+    --color-page: #f7f7f7;
+    --color-error: #ea3223;
+    --color-danger: #ea3223;
+    --color-success: #07c160;
+    --color-warning: #faad14;
+    --color-text-1: #1c1c1c;
+    --color-text-2: #666;
+    --color-text-3: #878791;
+    --color-text-4: #ccc;
+    --color-link: #1890ff;
+    --color-border: #ededed;
+    --font-size-footnote: 10px;
+    --font-size-tips: 12px;
+    --font-size-content: 14px;
+    --font-size-subtitle: 16px;
+    --font-size-title: 18px;
+    --font-size-headline: 20px;
+    --base-space: 4px;
+    --space-1: calc(var(--base-space) * 1);
+    --space-2: calc(var(--base-space) * 2);
+    --space-3: calc(var(--base-space) * 3);
+    --space-4: calc(var(--base-space) * 4);
+    --space-5: calc(var(--base-space) * 5);
+    --space-6: calc(var(--base-space) * 6);
+    --space-7: calc(var(--base-space) * 7);
+    --space-8: calc(var(--base-space) * 8);
+    --space-9: calc(var(--base-space) * 9);
+    --space-10: calc(var(--base-space) * 10);
+    --box-shadow: 0px 2px 5px 0px rgb(69 69 69 / 16%);
+
+    // -- vant start --
+    --van-black: #000;
+    --van-white: #fff;
+    --van-gray-1: #f7f8fa;
+    --van-gray-2: #f2f3f5;
+    --van-gray-3: #ebedf0;
+    --van-gray-4: #dcdee0;
+    --van-gray-5: #c8c9cc;
+    --van-gray-6: #969799;
+    --van-gray-7: #646566;
+    --van-gray-8: #323233;
+    --van-red: var(--color-error);
+    --van-blue: var(--color-master);
+    --van-orange: #ff976a;
+    --van-orange-dark: #ed6a0c;
+    --van-orange-light: #fffbe8;
+    --van-green: var(--color-success);
+    // -- vant end --
+}
+
+@colorMaster: var(--color-master);
+@colorMasterLight1: var(--color-master-light1);
+@colorMasterLight2: var(--color-master-light2);
+@colorPage: var(--color-page);
+@colorError: var(--color-error);
+@colorSuccess: var(--color-success);
+@colorWarning: var(--color-warning);
+@colorText1: var(--color-text-1);
+@colorText2: var(--color-text-2);
+@colorText3: var(--color-text-3);
+@colorText4: var(--color-text-4);
+@colorBorder: var(--color-border);
+
+@fontSizeFootnote: var(--font-size-footnote);
+@fontSizeTips: var(--font-size-tips);
+@fontSizeContent: var(--font-size-content);
+@fontSizeSubTitle: var(--font-size-subtitle);
+@fontSizeTitle: var(--font-size-title);
+@fontSizeHeadline: var(--font-size-headline);
+
+// 页面间距需遵循以 4 为最小单位原则，元素之间间距、元素高度为 4 的倍数
+@space1: var(--base-space);
+@space2: calc(@space1 * 2);
+@space3: calc(@space1 * 3);
+@space4: calc(@space1 * 4);
+@space5: calc(@space1 * 5);
+@space6: calc(@space1 * 6);
+@space7: calc(@space1 * 7);
+@space8: calc(@space1 * 8);
+@space9: calc(@space1 * 9);
+@space10: calc(@space1 * 10);
+@space11: calc(@space1 * 11);
+@space12: calc(@space1 * 12);
+
+.masterColor {
+    color: @colorMaster;
+}
+
+.dangerColor {
+    color: @colorError;
+}

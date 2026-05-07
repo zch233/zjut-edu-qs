@@ -1,0 +1,30 @@
+@import './reset.css';
+
+#app {
+    min-height: 100vh;
+    font-size: @fontSizeContent;
+    color: @colorText1;
+    background-color: @colorPage;
+
+    [class*='-avatar'] {
+        > img {
+            width: 100%;
+        }
+    }
+    .placeholderDom {
+        opacity: 0;
+        pointer-events: none;
+    }
+    .preventClick {
+        pointer-events: none;
+    }
+    .noFieldLabel {
+        .van-field__label {
+            width: auto;
+            margin-right: 0;
+            >label {
+                display: none;
+            }
+        }
+    }
+}

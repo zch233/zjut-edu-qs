@@ -1,0 +1,84 @@
+.questionnaireSubmit {
+    min-height: 100vh;
+    background-color: #fff;
+
+    &.disabled {
+        .questionsWrapper:not(.questionsImageUpload) {
+            pointer-events: none;
+        }
+
+        .van-uploader__preview-delete,
+        .van-uploader__upload {
+            display: none;
+        }
+    }
+
+    &-header {
+        padding: @space4;
+        font-size: @fontSizeContent;
+        line-height: 1.4;
+
+        > h1 {
+            margin-bottom: @space3;
+            font-size: @fontSizeSubTitle;
+            font-weight: bold;
+            color: #000;
+            text-align: center;
+        }
+    }
+
+    &-main {
+        padding: 1px 0;
+
+        &-item {
+            padding: 0 @space5;
+            margin-bottom: @space5;
+
+            &-title {
+                padding: @space4 0;
+                font-size: @fontSizeTitle;
+                line-height: 1.2;
+                color: #333;
+            }
+
+            &-tips {
+                margin-top: 1em;
+                font-size: @fontSizeTips;
+                line-height: 1.2;
+                color: @colorText2;
+            }
+        }
+    }
+
+    &-footer {
+        display: flex;
+        padding: @space4 @space2;
+        margin-top: @space3;
+
+        > button {
+            height: 40px;
+            font-size: @fontSizeContent;
+            line-height: 40px;
+
+            &:first-child {
+                border-radius: 10px 0 0 10px;
+            }
+
+            &:last-child {
+                border-radius: 0 10px 10px 0;
+            }
+
+            &:first-child:last-child {
+                border-radius: 10px;
+            }
+        }
+    }
+}
+
+.pageStatus {
+    padding-top: 14vh;
+
+    &.statusLoading {
+        padding-top: 41vh;
+    }
+}

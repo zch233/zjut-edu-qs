@@ -1,0 +1,24 @@
+.questionTips {
+    display: inline-block;
+    overflow: hidden;
+    line-height: 1.5;
+    white-space: nowrap;
+    transition: all 0.2s;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: var(--line-clamp);
+
+    &-expand {
+        float: right;
+        clear: both;
+        color: @colorMaster;
+        cursor: pointer;
+    }
+
+    &::before {
+        float: right;
+        width: 0;
+        height: 100%;
+        margin-bottom: var(--empty-height);
+        content: '';
+    }
+}
