@@ -57,8 +57,7 @@ export default (configEnv: ConfigEnv): UserConfig => {
             // 本地跨域代理 https://cn.vitejs.dev/config/server-options.html#server-proxy
             proxy: {
                 '/api': {
-                    // target: 'http://10.123.234.214:19910/api',
-                    target: 'https://uat-api.group-ds.com/dt-capybara-service-content/api',
+                    target: 'http://127.0.0.1:18810/api',
                     changeOrigin: true,
                     rewrite: path => path.replace(/^\/api/, ''),
                 },
